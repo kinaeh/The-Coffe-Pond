@@ -1,0 +1,92 @@
+
+/* //se tienen que config todos los estilos dependiendo de todas las resoluciones, al final tendremos minimo unas 3
+//pero, a estas alturas para no hacer esto se usa un Framework (alguien ya se quemo haciendo el trabajo), se usa Bootstrap, que utiliza el sistema de columnas,
+ents en vez de hacer todos los estilos pone de que tam sera cada columna segun el dispositivo */
+/*hay 2 formas de usar este framework, local o --- , si es local si tendra estilo offline si no no
+se recomienda no hacerlo local para que pese menos*/
+
+/*se recomienda hacer un .css y propio y aparte adjuntar la libreria de bootstrap, para facilitar pero si tener estilo propio*/
+
+/*: = pseudo-clases para hacer referencia a un estado de una clase o una jerarquia especial*/
+:root {  /*usar root para declarar y acomodar mejor atributos globales */
+    --bg-header: #E2D9C2;
+    --bg-body: #964F3E;
+    --text-header: #000000;
+    --text-body: #FFFFFF;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-body);
+    padding-top: 60px;
+}
+
+.custom-navbar {
+    background-color: var(--bg-header) !important;
+    border-bottom: 2px solid #ccc;
+}
+
+.brand-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: var(--text-header);
+}
+
+.nav-link {
+    color: var(--text-header) !important;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+section {
+    min-height: 80vh;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 2.5rem;
+}
+
+.main-img {
+    max-height: 3000px;
+    object-fit: cover;
+}
+
+.product-thumb {
+    width: 200px !important; 
+    height: 200px !important;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    .hero-section .row {
+        text-align: center;
+    }
+    
+    .hero-section h1 {
+        font-size: 1.8rem;
+        margin-top: 20px;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .custom-menu {
+        background-color: var(--bg-header);
+    }
+}
+
+/*fuente*/
+.italic-text {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    opacity: 0.9;
+}
